@@ -1,0 +1,56 @@
+<!--@formatter:on-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta
+      charset="UTF-8"
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style_quiz.css" />
+    <title>Quiz App</title>
+  </head>
+  <body>
+    <div class="main-quiz-container">
+      <nav class="navbar">
+        <div class="quiz-nav">
+          <img
+            src="./assets/FAQ.png"
+            alt="Logo"
+            width="60"
+            height="100"
+            class="logo"
+          />
+          <h3 id="name"></h3>
+        </div>
+      </nav>
+      <div id="time"></div>
+      <div id="quiz-number">Quiz</div>
+      <div class="quiz-container">
+        <h2 id="question">1. Question Goes Here</h2>
+        <div class="answer-btn">
+          <div class="questions">
+            <input type="radio" name="answer" class="btn" />
+            <span id="option-a">Question 01</span>
+          </div>
+          <div class="questions">
+            <input type="radio" name="answer" class="btn" />
+            <span id="option-b">Question 02</span>
+          </div>
+          <div class="questions">
+            <input type="radio" name="answer" class="btn" />
+            <span id="option-c">Question 03</span>
+          </div>
+          <div class="questions">
+            <input type="radio" name="answer" class="btn" />
+            <span id="option-d">Question 04</span>
+          </div>
+        </div>
+      </div>
+      <button class="next-btn" id="next">Next</button>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
